@@ -1,4 +1,17 @@
+body {
+    background-color: green;
+}
+nav {
+    background-color: gray;
+
+}
+
 h1 {
     color: blue;
     text-align: center;
 }
+p {
+    color: black;
+    text-align: center;
+    font-size: 23px;
+}   
