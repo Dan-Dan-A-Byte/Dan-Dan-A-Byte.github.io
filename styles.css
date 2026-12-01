@@ -6,7 +6,13 @@ nav {
      
     
 }
+.logo {
+    height: 60px;
+    margin-right: 20px;
+    
 
+    
+}
 nav ul {
     list-style-type: none;
     margin: 0;
@@ -22,6 +28,8 @@ nav li:hover {
     padding: 15px 18px;
     font-size: large;
 }
+
+
 
 
 h1 {
