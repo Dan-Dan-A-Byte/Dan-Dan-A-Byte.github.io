@@ -6,6 +6,7 @@ nav {
     text-align: center;
     display:flex;
     list-style-type: none;
+    margin:none;
 
 }
 
