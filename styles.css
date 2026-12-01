@@ -3,12 +3,26 @@ body {
 }
 nav {
     background-color: gray;
-    text-align: center;
-    display:flex;
+     
+    
+}
+
+nav ul {
     list-style-type: none;
-    margin:none;
+    margin: 0;
+    padding: 15px 18px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    
 
 }
+nav li:hover {
+    background-color: white;
+    padding: 15px 18px;
+    font-size: large;
+}
+
 
 h1 {
     color: blue;
