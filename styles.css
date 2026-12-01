@@ -1,5 +1,8 @@
 body {
     background-color: darkgray;
+    max-width: 100ch;
+    margin: 45px auto;
+    
     
 }
 
@@ -15,6 +18,7 @@ nav {
 
     
 }
+
 nav ul {
     list-style-type: none;
     margin: 0;
