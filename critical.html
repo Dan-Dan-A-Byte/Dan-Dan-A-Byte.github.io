@@ -5,17 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Social and Political Risks of Claude AI</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
 
 <body>
     <header>
         <nav>
-            <img src="websitelogo.png"  alt="Website Logo" class="logo">
             <ul>
-                <li><a href="index.html"><strong>HomePage/Introduction</strong></a></li>
-                <li><a href="tech.html"><strong>Technology and Its Applications</strong></a></li>
-                
+                <li><a href="index.html">HomePage/Introduction</a></li>
+                <li><a href="tech.html">Technology and Its Applications</a></li>
+                <li><a href="critical.html">Critical Discussion of Technology</a></li>
             </ul>
         </nav>
 
@@ -43,6 +41,12 @@
                 impact and costs) and two political risks (regulation
                 and government control of access). Claude, including
                 the Opus models, is our example throughout.
+            </p>
+
+            <p>
+                After the risks, we look at them through different
+                ethical lenses and then give recommendations for using
+                the technology in a less harmful way.
             </p>
         </section>
 
@@ -127,8 +131,8 @@
 
             <p>
                 Researchers estimate that training an earlier large language
-                model in Microsoft's U.S. data centers could directly evaporate
-                700,000 liters of clean freshwater. They also found that a 500 ml bottle
+                model in Microsoft's U.S. data centers could directly evaporate 700,000 liters
+                of clean freshwater. They also found that a 500 ml bottle
                 of water covers roughly 10 to 50 medium length responses,
                 depending on where the data center is located
                 (Li et al., 2023).
@@ -146,4 +150,878 @@
                 for 100 percent of the grid upgrades needed to connect
                 its data centers. It also said it will work to bring new
                 power generation online, invest in systems that cut power
-                use at peak times, and use water
+                use at peak times, and use water efficient cooling.
+                These commitments apply to data centers Anthropic builds
+                with partners. For capacity it leases from existing data
+                centers, it says it is still exploring ways to address
+                the effects (Anthropic, 2026). These are promises. Their
+                real results still need to be measured.
+            </p>
+
+            <p>
+                <strong>Sources:</strong>
+                <a href="https://datacenterdynamics.com/en/news/iea-data-center-energy-consumption-set-to-double-by-2030-to-945twh"
+                   target="_blank" rel="noopener noreferrer">
+                    Data Center Dynamics on the IEA report
+                </a>,
+                <a href="https://arxiv.org/abs/2304.03271"
+                   target="_blank" rel="noopener noreferrer">
+                    Making AI Less Thirsty
+                </a>,
+                <a href="https://www.anthropic.com/news/covering-electricity-price-increases"
+                   target="_blank" rel="noopener noreferrer">
+                    Anthropic on covering electricity price increases
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Social Risk 2: Costs and Unequal Access</h2>
+
+            <h3>Why Is Frontier AI So Expensive?</h3>
+
+            <p>
+                Training a top AI model takes huge amounts of hardware,
+                skilled staff, and energy. Epoch AI found that the cost
+                of training frontier models has grown by about 2 to 3
+                times per year. If that trend continues, the largest
+                training runs could cost more than $1 billion by 2027
+                (Epoch AI, 2024).
+            </p>
+
+            <figure>
+                <svg viewBox="0 0 720 150" width="100%"
+                     style="max-width:720px"
+                     role="img"
+                     aria-label="How high AI costs concentrate power">
+
+                    <rect x="10" y="35" width="190" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="105" y="65" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Very High
+                    </text>
+                    <text x="105" y="88" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Training Costs
+                    </text>
+
+                    <text x="230" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="260" y="35" width="190" height="75"
+                          rx="10" fill="#d97757"/>
+                    <text x="355" y="65" text-anchor="middle"
+                          font-size="16" fill="#ffffff">
+                        Only a Few
+                    </text>
+                    <text x="355" y="88" text-anchor="middle"
+                          font-size="16" fill="#ffffff">
+                        Can Afford It
+                    </text>
+
+                    <text x="480" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="510" y="35" width="200" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="610" y="65" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Power Concentrated
+                    </text>
+                    <text x="610" y="88" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        in a Few Companies
+                    </text>
+                </svg>
+
+                <figcaption>
+                    Simplified effect of rising AI development costs.
+                </figcaption>
+            </figure>
+
+            <h3>Who Pays?</h3>
+
+            <ul>
+                <li>
+                    <strong>Companies and governments:</strong> They pay
+                    to use powerful models, so smaller organizations may
+                    be left behind.
+                </li>
+                <li>
+                    <strong>Individual users:</strong> The strongest
+                    features often sit behind paid plans. People who can
+                    pay get more, and people who cannot get less.
+                </li>
+                <li>
+                    <strong>Local communities:</strong> Large data centers
+                    can raise demand on power grids. That raises concerns
+                    that nearby residents could see higher electricity
+                    bills. Anthropic's 2026 pledge to cover grid upgrades
+                    is a response to this concern.
+                </li>
+            </ul>
+
+            <h3>Why It Matters</h3>
+
+            <p>
+                Epoch AI notes that only a few large organizations can
+                keep up with these expenses. That may limit new ideas
+                and put control over frontier AI in very few hands. If
+                the benefits of AI mostly go to people who can afford
+                it, the gap between groups could grow.
+            </p>
+
+            <p>
+                <strong>Sources:</strong>
+                <a href="https://epoch.ai/blog/how-much-does-it-cost-to-train-frontier-ai-models"
+                   target="_blank" rel="noopener noreferrer">
+                    Epoch AI on training costs
+                </a>,
+                <a href="https://www.anthropic.com/news/covering-electricity-price-increases"
+                   target="_blank" rel="noopener noreferrer">
+                    Anthropic on covering electricity price increases
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Political Risk 1: Regulation and Oversight</h2>
+
+            <h3>Who Sets the Rules?</h3>
+
+            <p>
+                Governments are still deciding how to control AI. The
+                European Union's AI Act is one of the biggest efforts.
+                Its rules for general purpose AI models began to apply
+                on 2 August 2025. A one year enforcement grace period
+                for companies that signed the EU's Code of Practice
+                ended on 2 August 2026. Transparency rules, such as
+                telling people when they are talking to an AI and
+                labeling deepfakes, also apply from that date
+                (Data Protection Report, 2026).
+            </p>
+
+            <h3>The Risk</h3>
+
+            <p>
+                Rules differ from country to country. A company like
+                Anthropic has to follow many sets of laws at once. If
+                rules are too weak, the public may be harmed. If rules
+                are unclear or change fast, companies and the
+                governments that use their tools struggle to plan.
+                Governments are also customers. The Alberta example on
+                our <a href="tech.html">applications page</a> shows a
+                government using Claude, which means it is both a
+                user and a rule maker.
+            </p>
+
+            <p>
+                <strong>Source:</strong>
+                <a href="https://www.dataprotectionreport.com/2026/07/the-eu-ai-act-when-does-it-become-enforceable-now/"
+                   target="_blank" rel="noopener noreferrer">
+                    Data Protection Report: When Does the EU AI Act Become Enforceable
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Political Risk 2: Government Control of Access</h2>
+
+            <h3>What Happened in 2026?</h3>
+
+            <p>
+                In June 2026, the U.S. government ordered Anthropic to
+                restrict all foreign nationals, including its own
+                employees, from using its two most powerful models,
+                Claude Fable 5 and Claude Mythos 5. The government gave
+                no specific reason beyond unspecified national security
+                concerns. Anthropic shut off access. On June 30, the
+                Department of Commerce removed the export controls, and
+                Anthropic began restoring access on July 1
+                (Al Jazeera, 2026).
+            </p>
+
+            <figure>
+                <svg viewBox="0 0 720 150" width="100%"
+                     style="max-width:720px"
+                     role="img"
+                     aria-label="Timeline of the 2026 export control order">
+
+                    <rect x="10" y="35" width="150" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="85" y="65" text-anchor="middle"
+                          font-size="15" fill="#222">
+                        June
+                    </text>
+                    <text x="85" y="88" text-anchor="middle"
+                          font-size="15" fill="#222">
+                        Order Issued
+                    </text>
+
+                    <text x="180" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="200" y="35" width="150" height="75"
+                          rx="10" fill="#d97757"/>
+                    <text x="275" y="65" text-anchor="middle"
+                          font-size="15" fill="#ffffff">
+                        Access
+                    </text>
+                    <text x="275" y="88" text-anchor="middle"
+                          font-size="15" fill="#ffffff">
+                        Shut Off
+                    </text>
+
+                    <text x="370" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="390" y="35" width="150" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="465" y="65" text-anchor="middle"
+                          font-size="15" fill="#222">
+                        June 30
+                    </text>
+                    <text x="465" y="88" text-anchor="middle"
+                          font-size="15" fill="#222">
+                        Controls Lifted
+                    </text>
+
+                    <text x="560" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="580" y="35" width="130" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="645" y="65" text-anchor="middle"
+                          font-size="15" fill="#222">
+                        July 1
+                    </text>
+                    <text x="645" y="88" text-anchor="middle"
+                          font-size="15" fill="#222">
+                        Access Restored
+                    </text>
+                </svg>
+
+                <figcaption>
+                    Timeline of the 2026 export control order on two Claude models.
+                </figcaption>
+            </figure>
+
+            <h3>The Conditions</h3>
+
+            <p>
+                According to the report, Anthropic no longer needs an
+                export license. In return, it agreed to proactively
+                detect and address security risks in the models, work
+                with the government on standards for future models,
+                and report malicious activity to the government.
+            </p>
+
+            <h3>Why It Is a Risk</h3>
+
+            <ul>
+                <li>
+                    A tool people depend on can be cut off by a
+                    political decision, with little warning.
+                </li>
+                <li>
+                    Users and workers outside the United States lost
+                    access during the restriction.
+                </li>
+                <li>
+                    The reason was not explained. One analyst said
+                    reports of the models being jailbroken were
+                    overstated and that the government likely
+                    overreacted.
+                </li>
+                <li>
+                    It raises a bigger question about whether
+                    governments will approve every frontier model
+                    release in the future.
+                </li>
+            </ul>
+
+            <p>
+                This order covered Anthropic's two most powerful models,
+                not every Claude model. Even so, it shows how closely AI
+                companies are tied to national politics and security.
+            </p>
+
+            <p>
+                <strong>Source:</strong>
+                <a href="https://www.aljazeera.com/economy/2026/7/1/us-lifts-restrictions-on-powerful-ai-models-fable-mythos-anthropic-says"
+                   target="_blank" rel="noopener noreferrer">
+                    Al Jazeera: US Lifts Restrictions on Powerful AI Models
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Comparing the Risks</h2>
+
+            <table border="1" cellpadding="10"
+                   style="border-collapse:collapse; width:100%">
+                <thead>
+                    <tr>
+                        <th>Risk</th>
+                        <th>Type</th>
+                        <th>Who Is Affected</th>
+                        <th>Main Concern</th>
+                        <th>Response So Far</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Environmental Impact</td>
+                        <td>Social</td>
+                        <td>Communities near data centers, the public</td>
+                        <td>Energy and water use</td>
+                        <td>Grid upgrade pledges, efficient cooling</td>
+                    </tr>
+                    <tr>
+                        <td>Costs and Access</td>
+                        <td>Social</td>
+                        <td>Small organizations, individual users, local residents</td>
+                        <td>Power concentrated in a few companies, unequal access</td>
+                        <td>Pledges to cover electricity costs</td>
+                    </tr>
+                    <tr>
+                        <td>Regulation</td>
+                        <td>Political</td>
+                        <td>Companies, governments, the public</td>
+                        <td>Different and changing rules</td>
+                        <td>EU AI Act, codes of practice</td>
+                    </tr>
+                    <tr>
+                        <td>Government Control of Access</td>
+                        <td>Political</td>
+                        <td>Customers and workers outside the U.S.</td>
+                        <td>Sudden loss of access, unclear reasons</td>
+                        <td>Export controls lifted with security conditions</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Looking at the Risks Through Ethical Lenses</h2>
+
+            <p>
+                An ethical lens is a way of deciding what is right.
+                Different lenses ask different questions, so the same
+                facts can lead to different conclusions. We use five
+                common lenses from the Markkula Center for Applied
+                Ethics: utilitarian, rights, justice, common good, and
+                virtue (Velasquez et al., n.d.). We also connect them to
+                the ACM Code of Ethics, which tells computing
+                professionals to avoid harm and to make the public good
+                a central concern (Association for Computing Machinery,
+                2018).
+            </p>
+
+            <figure>
+                <svg viewBox="0 0 720 150" width="100%"
+                     style="max-width:720px"
+                     role="img"
+                     aria-label="Same facts seen through different ethical lenses">
+
+                    <rect x="10" y="35" width="190" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="105" y="65" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Same Facts
+                    </text>
+                    <text x="105" y="88" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        About an AI System
+                    </text>
+
+                    <text x="230" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="260" y="35" width="190" height="75"
+                          rx="10" fill="#d97757"/>
+                    <text x="355" y="65" text-anchor="middle"
+                          font-size="16" fill="#ffffff">
+                        Different
+                    </text>
+                    <text x="355" y="88" text-anchor="middle"
+                          font-size="16" fill="#ffffff">
+                        Ethical Lens
+                    </text>
+
+                    <text x="480" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">→</text>
+
+                    <rect x="510" y="35" width="200" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="610" y="65" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Different Reading
+                    </text>
+                    <text x="610" y="88" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        of the Risk
+                    </text>
+                </svg>
+
+                <figcaption>
+                    Simplified view of how the choice of lens changes the conclusion.
+                </figcaption>
+            </figure>
+
+            <h3>How Each Lens Reads the Risks</h3>
+
+            <table border="1" cellpadding="10"
+                   style="border-collapse:collapse; width:100%">
+                <thead>
+                    <tr>
+                        <th>Lens</th>
+                        <th>Key Question</th>
+                        <th>Social Risks (Environment and Costs)</th>
+                        <th>Political Risks (Regulation and Access)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Utilitarian</td>
+                        <td>Which choice gives the greatest good for the greatest number?</td>
+                        <td>Environmental harm is weighed against benefits like faster work and new services. If the benefits are larger and the harm is reduced, use can be justified. Costs matter most when they fall on many people.</td>
+                        <td>Regulation is good if its safety gains outweigh its costs. Cutting off access is justified only if the security gain is bigger than the loss to everyone who lost access.</td>
+                    </tr>
+                    <tr>
+                        <td>Rights</td>
+                        <td>Whose rights could be violated?</td>
+                        <td>People have a right not to be harmed by pollution or water shortages, and not to pay higher bills for a service they do not use.</td>
+                        <td>People have a right to clear rules, honest reasons, and a way to respond. An order with no stated reason is a problem.</td>
+                    </tr>
+                    <tr>
+                        <td>Justice</td>
+                        <td>Are benefits and burdens shared fairly?</td>
+                        <td>Communities near data centers carry the energy and water burden, while users everywhere get the benefit. Features behind paid plans raise a fairness question too.</td>
+                        <td>Treating people differently by nationality, as the 2026 order did, raises fairness concerns. Similar cases should be treated the same way.</td>
+                    </tr>
+                    <tr>
+                        <td>Common Good</td>
+                        <td>What helps the whole community?</td>
+                        <td>A stable power grid, clean water, and clean air are shared goods. Planning should protect them together.</td>
+                        <td>Security and open access are both shared goods. Governments and companies should balance them in public.</td>
+                    </tr>
+                    <tr>
+                        <td>Virtue</td>
+                        <td>What would an honest and responsible person or company do?</td>
+                        <td>A responsible company measures and reports its real impact and does not rely on promises alone.</td>
+                        <td>Good character means being open about why decisions were made, for governments and for companies.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Same Facts, Different Readings</h3>
+
+            <p>
+                <strong>Anthropic's electricity pledge.</strong> A
+                utilitarian reading sees a positive step, because it
+                lowers harm for many people. A rights reading says it is
+                not a favor but a duty, since residents should not be
+                forced to pay for a company's demand. A justice reading
+                asks whether it is fair enough, because the pledge covers
+                data centers built with partners and the company is
+                still exploring leased capacity. A virtue reading says
+                the pledge only counts if the company delivers and
+                reports the results.
+            </p>
+
+            <p>
+                <strong>The 2026 export control order.</strong> A
+                utilitarian reading asks whether the security gain was
+                larger than the loss to everyone who lost access. A
+                rights reading and a virtue reading both focus on the
+                missing explanation, because the government gave no
+                specific reason beyond national security concerns. A
+                justice reading points out that foreign users and
+                workers lost access while others did not.
+            </p>
+
+            <h3>What This Changes</h3>
+
+            <p>
+                No single lens settles the question. The lenses also
+                disagree about how much weight to give benefits and
+                harms. But in our analysis they agree on two things.
+                Costs and harms should not be pushed onto people who
+                did not choose them, and decisions about AI should be
+                open and explained. Those points of agreement are the
+                strongest ground for the recommendations below.
+            </p>
+
+            <p>
+                <strong>Sources:</strong>
+                <a href="https://www.scu.edu/ethics/ethics-resources/ethical-decision-making/thinking-ethically"
+                   target="_blank" rel="noopener noreferrer">
+                    Markkula Center: Thinking Ethically
+                </a>,
+                <a href="https://www.acm.org/code-of-ethics"
+                   target="_blank" rel="noopener noreferrer">
+                    ACM Code of Ethics
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Recommendations for Less Harmful Use</h2>
+
+            <p>
+                The risks above are real, but they can be reduced. We
+                group our recommendations into technological strategies,
+                social strategies, and policy changes. No one group is
+                enough on its own.
+            </p>
+
+            <figure>
+                <svg viewBox="0 0 720 150" width="100%"
+                     style="max-width:720px"
+                     role="img"
+                     aria-label="Three groups of recommendations">
+
+                    <rect x="10" y="35" width="190" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="105" y="65" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Technological
+                    </text>
+                    <text x="105" y="88" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Strategies
+                    </text>
+
+                    <text x="230" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">+</text>
+
+                    <rect x="260" y="35" width="190" height="75"
+                          rx="10" fill="#d97757"/>
+                    <text x="355" y="65" text-anchor="middle"
+                          font-size="16" fill="#ffffff">
+                        Social
+                    </text>
+                    <text x="355" y="88" text-anchor="middle"
+                          font-size="16" fill="#ffffff">
+                        Strategies
+                    </text>
+
+                    <text x="480" y="82" text-anchor="middle"
+                          font-size="25" fill="#888">+</text>
+
+                    <rect x="510" y="35" width="200" height="75"
+                          rx="10" fill="#e8e8e8"/>
+                    <text x="610" y="65" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Policy
+                    </text>
+                    <text x="610" y="88" text-anchor="middle"
+                          font-size="16" fill="#222">
+                        Changes
+                    </text>
+                </svg>
+
+                <figcaption>
+                    Less harmful use needs all three working together.
+                </figcaption>
+            </figure>
+
+            <h3>Technological Strategies</h3>
+
+            <ul>
+                <li>
+                    <strong>Match the model to the task.</strong> Use
+                    smaller, cheaper models for simple jobs and save the
+                    largest models for hard problems. This cuts energy,
+                    water, and cost.
+                </li>
+                <li>
+                    <strong>Cut peak demand and cool efficiently.</strong>
+                    Use systems that lower power use at peak times and
+                    water efficient cooling, as Anthropic says it is
+                    doing (Anthropic, 2026).
+                </li>
+                <li>
+                    <strong>Add new power generation.</strong> Bring new
+                    generation online to match data center demand so
+                    existing customers are not squeezed.
+                </li>
+                <li>
+                    <strong>Measure real use.</strong> Track energy and
+                    water per request and publish it, so claims can be
+                    checked.
+                </li>
+                <li>
+                    <strong>Keep humans in the loop.</strong> As in the
+                    Alberta workflow, people should review AI output
+                    before it is used.
+                </li>
+            </ul>
+
+            <h3>Social Strategies</h3>
+
+            <ul>
+                <li>
+                    <strong>Build AI literacy.</strong> Teach users when
+                    AI is likely to be wrong and when a lighter tool is
+                    enough.
+                </li>
+                <li>
+                    <strong>Widen access.</strong> Offer free or low cost
+                    access for schools, nonprofits, small businesses, and
+                    public services, so the benefits do not go only to
+                    people who can pay.
+                </li>
+                <li>
+                    <strong>Involve communities early.</strong> Ask nearby
+                    residents before building and share benefits like
+                    jobs and local investment. Anthropic says it will
+                    partner with local leaders on this (Anthropic, 2026).
+                </li>
+                <li>
+                    <strong>Support workers.</strong> Plan for job change,
+                    such as in customer service, with retraining and clear
+                    communication.
+                </li>
+                <li>
+                    <strong>Be open about AI use.</strong> Tell people
+                    when they are talking to an AI.
+                </li>
+            </ul>
+
+            <h3>Policy Level Recommendations</h3>
+
+            <ul>
+                <li>
+                    <strong>Require energy and water reporting that
+                    covers everyday use.</strong> The EU AI Act already
+                    requires providers of general purpose models to
+                    document known or estimated energy consumption
+                    (Bundesnetzagentur, n.d.). But Alder et al. (2024)
+                    note that this covers the development phase and not
+                    inference, and they recommend naming inference
+                    explicitly. Water reporting should be added too.
+                </li>
+                <li>
+                    <strong>Make cost pledges into rules.</strong> Grid
+                    upgrade and electricity cost protections should apply
+                    to all large data centers, not only to companies
+                    that choose to promise them.
+                </li>
+                <li>
+                    <strong>Set clear rules for access restrictions.</strong>
+                    Governments should give written reasons, keep the
+                    scope narrow, set time limits, and offer a way to
+                    respond. In the 2026 case, no specific reason was
+                    given beyond national security concerns
+                    (Al Jazeera, 2026).
+                </li>
+                <li>
+                    <strong>Coordinate across countries.</strong> Shared
+                    standards reduce conflicting rules for companies and
+                    protect users.
+                </li>
+                <li>
+                    <strong>Fund independent audits and access programs.</strong>
+                    Public money can check company claims and help close
+                    the access gap.
+                </li>
+            </ul>
+
+            <h3>Recommendations by Risk</h3>
+
+            <table border="1" cellpadding="10"
+                   style="border-collapse:collapse; width:100%">
+                <thead>
+                    <tr>
+                        <th>Risk</th>
+                        <th>Technological</th>
+                        <th>Social</th>
+                        <th>Policy</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Environmental Impact</td>
+                        <td>Efficient models, peak power cuts, water efficient cooling, measuring real use</td>
+                        <td>Community involvement, responsible use habits</td>
+                        <td>Energy and water reporting that includes everyday use</td>
+                    </tr>
+                    <tr>
+                        <td>Costs and Access</td>
+                        <td>Match the model to the task to cut cost</td>
+                        <td>Free or low cost access for schools, nonprofits, and small businesses</td>
+                        <td>Turn cost pledges into rules, fund access programs</td>
+                    </tr>
+                    <tr>
+                        <td>Regulation</td>
+                        <td>Build documentation and testing into products</td>
+                        <td>AI literacy, telling people when AI is used</td>
+                        <td>Coordinate rules across countries, fund audits</td>
+                    </tr>
+                    <tr>
+                        <td>Government Control of Access</td>
+                        <td>Keep human review and plan for outages</td>
+                        <td>Customers prepare backup plans</td>
+                        <td>Written reasons, narrow scope, time limits, a way to respond</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>
+                <strong>Sources:</strong>
+                <a href="https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/12_EnergyEfficiency/start.html"
+                   target="_blank" rel="noopener noreferrer">
+                    Bundesnetzagentur on AI energy and resource efficiency
+                </a>,
+                <a href="https://ar5iv.labs.arxiv.org/html/2409.07471"
+                   target="_blank" rel="noopener noreferrer">
+                    AI, Climate, and Transparency
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Why Do These Risks Matter?</h2>
+
+            <p>
+                Claude AI gives real benefits, but those benefits come
+                with costs that are easy to miss. The environment pays
+                for the energy and water. Communities and users pay in
+                money and in access. Governments decide the rules and,
+                sometimes, who can use the tools at all.
+            </p>
+
+            <p>
+                A company can promise to do better, but promises are
+                not results. Strong AI also needs clear rules,
+                honest reporting, and public attention so that the
+                benefits are shared fairly.
+            </p>
+
+            <p>
+                The ethical lenses show that people can disagree about
+                how to weigh benefits and harms. They also show where
+                people agree: costs should not be pushed onto people
+                who did not choose them, and decisions should be open
+                and explained. Technology, social action, and policy
+                can all move us in that direction.
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>References</h2>
+
+            <p>
+                Al Jazeera. (2026, July 1).
+                <em>US lifts restrictions on powerful AI models Fable and Mythos, Anthropic says.</em>
+                <a href="https://www.aljazeera.com/economy/2026/7/1/us-lifts-restrictions-on-powerful-ai-models-fable-mythos-anthropic-says"
+                   target="_blank" rel="noopener noreferrer">
+                    View article
+                </a>
+            </p>
+
+            <p>
+                Alder, N., Ebert, K., Herbrich, R., &amp; Hacker, P. (2024).
+                <em>AI, climate, and transparency: Operationalizing and improving the AI Act.</em>
+                arXiv.
+                <a href="https://ar5iv.labs.arxiv.org/html/2409.07471"
+                   target="_blank" rel="noopener noreferrer">
+                    View paper
+                </a>
+            </p>
+
+            <p>
+                Anthropic. (2026, February 11).
+                <em>Covering electricity price increases.</em>
+                <a href="https://www.anthropic.com/news/covering-electricity-price-increases"
+                   target="_blank" rel="noopener noreferrer">
+                    View article
+                </a>
+            </p>
+
+            <p>
+                Association for Computing Machinery. (2018).
+                <em>ACM code of ethics and professional conduct.</em>
+                <a href="https://www.acm.org/code-of-ethics"
+                   target="_blank" rel="noopener noreferrer">
+                    View code
+                </a>
+            </p>
+
+            <p>
+                Bundesnetzagentur. (n.d.).
+                <em>Energy and resource efficiency.</em>
+                <a href="https://www.bundesnetzagentur.de/EN/Areas/Digitalisation/AI/12_EnergyEfficiency/start.html"
+                   target="_blank" rel="noopener noreferrer">
+                    View page
+                </a>
+            </p>
+
+            <p>
+                Data Center Dynamics. (2025).
+                <em>IEA: Data center energy consumption set to double by 2030 to 945TWh.</em>
+                <a href="https://datacenterdynamics.com/en/news/iea-data-center-energy-consumption-set-to-double-by-2030-to-945twh"
+                   target="_blank" rel="noopener noreferrer">
+                    View article
+                </a>
+            </p>
+
+            <p>
+                Data Protection Report. (2026, July).
+                <em>The EU AI Act: When does it become enforceable now?</em>
+                <a href="https://www.dataprotectionreport.com/2026/07/the-eu-ai-act-when-does-it-become-enforceable-now/"
+                   target="_blank" rel="noopener noreferrer">
+                    View article
+                </a>
+            </p>
+
+            <p>
+                Epoch AI. (2024).
+                <em>How much does it cost to train frontier AI models?</em>
+                <a href="https://epoch.ai/blog/how-much-does-it-cost-to-train-frontier-ai-models"
+                   target="_blank" rel="noopener noreferrer">
+                    View article
+                </a>
+            </p>
+
+            <p>
+                Li, P., Yang, J., Islam, M. A., &amp; Ren, S. (2023).
+                <em>Making AI less "thirsty": Uncovering and addressing the secret water footprint of AI models.</em>
+                arXiv.
+                <a href="https://arxiv.org/abs/2304.03271"
+                   target="_blank" rel="noopener noreferrer">
+                    View paper
+                </a>
+            </p>
+
+            <p>
+                Velasquez, M., Andre, C., Shanks, T., &amp; Meyer, M. J. (n.d.).
+                <em>Thinking ethically: A framework for moral decision making.</em>
+                Markkula Center for Applied Ethics, Santa Clara University.
+                <a href="https://www.scu.edu/ethics/ethics-resources/ethical-decision-making/thinking-ethically"
+                   target="_blank" rel="noopener noreferrer">
+                    View article
+                </a>
+            </p>
+        </section>
+
+    </main>
+</body>
+</html>
